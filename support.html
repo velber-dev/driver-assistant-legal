@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Help for Driver Assistant, the independent delivery-offer companion app.">
+  <title>Driver Assistant Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --green: #087a3e;
+      --ink: #171a18;
+      --muted: #59615d;
+      --line: #e4e9e5;
+      --surface: #fff;
+      --page: #f3f6f4;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); line-height: 1.65; }
+    main { max-width: 800px; margin: 36px auto; padding: 36px; background: var(--surface); border: 1px solid var(--line); border-radius: 28px; }
+    header { display: flex; align-items: center; gap: 16px; margin: 12px 0 24px; }
+    .mark { display: grid; width: 52px; height: 52px; place-items: center; border-radius: 17px; background: var(--green); color: white; }
+    .wheel { width: 27px; height: 27px; border: 3px solid currentColor; border-radius: 50%; position: relative; }
+    .wheel::before { content: ""; position: absolute; inset: 6px; border: 2px solid currentColor; border-radius: 50%; }
+    .wheel::after { content: ""; position: absolute; width: 3px; height: 3px; border-radius: 50%; background: currentColor; top: 9px; left: 9px; box-shadow: 0 -7px currentColor, 6px 3px currentColor, 4px 8px currentColor, -4px 8px currentColor, -6px 3px currentColor; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.12; letter-spacing: -.035em; }
+    .intro { max-width: 650px; color: var(--muted); font-size: 1.1rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 18px; padding: 14px 0 25px; border-bottom: 1px solid var(--line); }
+    nav a, a { color: var(--green); font-weight: 650; }
+    section { scroll-margin-top: 20px; }
+    .topic { padding: 20px 0; border-bottom: 1px solid var(--line); }
+    h2 { margin: 0 0 7px; font-size: 1.17rem; line-height: 1.35; }
+    p { margin: 7px 0 0; color: var(--muted); }
+    .contact { margin-top: 24px; padding: 22px; border-radius: 20px; background: color-mix(in srgb, var(--green) 8%, var(--surface)); }
+    .contact p { margin-bottom: 12px; }
+    footer { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+    hr { margin: 42px 0; border: 0; border-top: 2px solid var(--line); }
+    @media (max-width: 640px) { main { margin: 0; padding: 24px 20px 36px; border: 0; border-radius: 0; } header { align-items: flex-start; } }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #f1f5f2; --muted: #bdc7c0; --line: #343c37; --surface: #171b18; --page: #0e110f; --green: #69d398; }
+      }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Language and policies"><a href="#english">English</a><a href="#francais" lang="fr">Français</a><a href="privacy-policy.html">Privacy policy / Confidentialité</a></nav>
+
+    <section id="english" lang="en">
+      <header>
+        <div class="mark" aria-hidden="true"><span class="wheel"></span></div>
+        <div><h1>Driver Assistant Support</h1><p class="intro">Quick help for using the app and understanding an offer alert.</p></div>
+      </header>
+
+      <article class="topic"><h2>Screen capture will not start</h2><p>Tap Start screen capture in Driver Assistant and approve the iOS screen-sharing prompt. iOS shares the full display, not just one app. Offer analysis pauses when the iPhone is locked because the offer is no longer visible.</p></article>
+      <article class="topic"><h2>An offer was missed or rated unexpectedly</h2><p>The app reads text visible on the screen using on-device recognition. It can miss or misread the price, full-trip distance, merchant, or order type. Compare the detected details and rule explanation with the offer. Driver Assistant does not accept or decline orders.</p></article>
+      <article class="topic"><h2>First order and extra order rules</h2><p>Extra-order rules apply when the offer text matches one of the extra-order labels configured in App Settings. If no extra-order rule is active, extra orders use the first-order rules. Review the order type and full-trip distance before deciding.</p></article>
+      <article class="topic"><h2>Alerts are missing or look different</h2><p>Allow notifications for Driver Assistant in iOS Settings. Focus modes, scheduled summaries, and notification settings can affect when an alert appears. iOS controls the alert’s appearance and timing.</p></article>
+      <article class="topic"><h2>Premium is not showing</h2><p>Open the plan screen and choose Restore Purchases while signed in to the Apple Account used for the purchase. Apple handles billing and subscription cancellation through Apple Account settings.</p></article>
+
+      <aside class="contact"><h2>Contact support</h2><p>Email <strong><a href="mailto:vladberejnoyy1@gmail.com">vladberejnoyy1@gmail.com</a></strong>. Include your iPhone model, iOS version, app version, and a short description of the issue. Please remove customer names, addresses, and order details from screenshots before sending them.</p><p>For privacy questions, see the <a href="privacy-policy.html">Privacy Policy</a>.</p></aside>
+      <footer><span>Driver Assistant is an independent beta app.</span><span>Last updated: 8 December 2026</span></footer>
+    </section>
+
+    <hr>
+
+    <section id="francais" lang="fr">
+      <header>
+        <div class="mark" aria-hidden="true"><span class="wheel"></span></div>
+        <div><h1>Assistance Driver Assistant</h1><p class="intro">Aide pour utiliser l’application et comprendre les alertes d’offres.</p></div>
+      </header>
+
+      <article class="topic"><h2>La capture d’écran ne démarre pas</h2><p>Dans Driver Assistant, touchez « Démarrer la capture » et autorisez le partage d’écran iOS. iOS partage l’écran entier, pas une seule app. L’analyse des offres s’interrompt lorsque l’iPhone est verrouillé, car l’offre n’est alors plus visible.</p></article>
+      <article class="topic"><h2>Une offre n’a pas été détectée ou son évaluation surprend</h2><p>L’application reconnaît le texte visible à l’écran sur l’appareil. Elle peut manquer ou mal lire le montant, la distance totale du trajet, le commerce ou le type de commande. Comparez les informations détectées et l’explication de la règle à l’offre. Driver Assistant n’accepte et ne refuse aucune commande.</p></article>
+      <article class="topic"><h2>Règles pour les premières commandes et les commandes supplémentaires</h2><p>Les règles des commandes supplémentaires s’appliquent lorsque le texte de l’offre correspond à l’un des libellés configurés dans les réglages. Si aucune règle active n’est définie pour les commandes supplémentaires, celles-ci utilisent les règles des premières commandes. Vérifiez le type de commande et la distance totale avant de décider.</p></article>
+      <article class="topic"><h2>Les alertes sont absentes ou différentes</h2><p>Autorisez les notifications de Driver Assistant dans les réglages iOS. Les modes de concentration, les résumés programmés et les réglages de notification peuvent modifier le moment d’affichage d’une alerte. iOS gère son apparence et son affichage.</p></article>
+      <article class="topic"><h2>Premium n’apparaît pas</h2><p>Ouvrez l’écran du forfait et choisissez « Restaurer les achats » avec le compte Apple utilisé lors de l’achat. Apple gère la facturation et la résiliation dans les réglages du compte Apple.</p></article>
+
+      <aside class="contact"><h2>Contacter l’assistance</h2><p>Écrivez à <strong><a href="mailto:vladberejnoyy1@gmail.com">vladberejnoyy1@gmail.com</a></strong>. Indiquez le modèle de votre iPhone, la version d’iOS, la version de l’application et décrivez brièvement le problème. Avant d’envoyer une capture d’écran, supprimez les noms, adresses et détails de commande des clients.</p><p>Pour les questions de confidentialité, consultez la <a href="privacy-policy.html">Politique de confidentialité</a>.</p></aside>
+      <footer><span>Driver Assistant est une application bêta indépendante.</span><span>Dernière mise à jour : 8 décembre 2026</span></footer>
+    </section>
+  </main>
+</body>
+</html>
